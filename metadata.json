@@ -1,0 +1,5 @@
+{
+  "name": "Architecture Renderer Q.LongArt",
+  "description": "An advanced tool to transform raw architectural images into photorealistic renders using AI. Users can upload an image and specify parameters like render mode, style, materials, and lighting to generate high-quality visualizations.",
+  "requestFramePermissions": []
+}
